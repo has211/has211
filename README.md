@@ -77,5 +77,8 @@ Hi, I'm Hasini, a B.Tech Artificial Intelligence and Machine Learning student at
 
 ---
 [![](https://komarev.com/ghpvc/?username=has211&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center">
+  <img src="koi/koi.gif" width="256" alt="My GitHub koi" />
+</p>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
